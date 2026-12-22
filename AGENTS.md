@@ -98,11 +98,5 @@ updated cask, commits only `Casks/`, and pushes to `main`.
 - Preserve unrelated user changes and stage only files in scope.
 - Use terse, descriptive commit messages.
 - Do not force-push or rewrite published history unless explicitly requested.
-- For authenticated GitHub CLI operations, use:
-
-```sh
-op plugin run gh -- <arguments>
-```
-
 - Publishing, repository settings changes, releases, and pull requests require
   an explicit user request.
